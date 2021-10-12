@@ -2,7 +2,7 @@ Vincent Bailey
 
 10/12/2021
 
-# DATA IN TRANSIT VS. DATA AT REST
+# Data in Transit vs. Data at Rest
 
 Data in transit, or data in motion, is data actively moving from one location to another such as across the internet or through a private network. Data protection in transit is the protection of this data while it’s traveling from network to network or being transferred from a local storage device to a cloud storage device – wherever data is moving, effective data protection measures for in transit data are critical as data is often considered less secure while in motion.
 
